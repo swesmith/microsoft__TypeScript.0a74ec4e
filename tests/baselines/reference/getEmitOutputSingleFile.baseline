@@ -1,0 +1,15 @@
+// === EmitOutput ===
+EmitSkipped: false
+
+FileName : outputDir/singleFile.js
+var x;
+class Bar {
+    x;
+    y;
+}
+var x;
+class Foo {
+    x;
+    y;
+}
+

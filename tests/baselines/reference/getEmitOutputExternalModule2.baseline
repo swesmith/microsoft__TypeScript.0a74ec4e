@@ -1,0 +1,15 @@
+// === EmitOutput ===
+EmitSkipped: false
+
+FileName : declSingleFile.js
+var x = 5;
+class Bar {
+    x;
+    y;
+}
+var x = "world";
+class Bar2 {
+    x;
+    y;
+}
+
